@@ -533,41 +533,41 @@
     <div class="card">
       <div class="row2">
         <div>
-          <label>Date</label>
+          <label>Date 📅</label>
           <input id="date" readonly>
         </div>
         <div>
-          <label>Time</label>
+          <label>Time ⏱️</label>
           <input id="time" readonly>
         </div>
       </div>
 
-      <label>Amount</label>
+      <label>Amount 💰</label>
       <input id="amount" type="number" inputmode="decimal" placeholder="0.00" step="0.01">
 
-      <label>Txn Type</label>
+      <label>Txn Type ⇄ </label>
       <select id="txnType"><option value="">Select…</option></select>
 
       <div class="row2">
         <div>
-          <label>Txn From</label>
+          <label>Txn From 🏦 </label>
           <select id="txnFrom"><option value="">Select…</option></select>
         </div>
         <div>
-          <label>Txn To</label>
+          <label>Txn To 🏦 </label>
           <select id="txnTo"><option value="">Select…</option></select>
         </div>
       </div>
 
-      <label>Category</label>
+      <label>Category 📊 </label>
       <div class="combo-wrap">
         <input type="text" id="categoryInput" class="combo-input" placeholder="Type to search…" autocomplete="off">
         <div class="combo-list" id="categoryList"></div>
       </div>
 
-      <label>Remarks</label>
+      <label>Remarks 🧾 </label>
       <input id="remarks" type="text" placeholder="Optional note">
-
+      
       <button class="primary" id="submitBtn" onclick="submitTxn()">Add Transaction</button>
       <div class="pending" id="pendingCount"></div>
     </div>
